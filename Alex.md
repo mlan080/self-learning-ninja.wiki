@@ -9,7 +9,14 @@
 ### # **3 Built-in types**
 ### # **Strings**
 ### # **Symbols**
+- Unique idenfiers that are code not data (string)
+- Same object id so each symbols refers to the same object
 ### # **Arrays and Hashes**
+Arrays - an object that stores other objects
+words = ["one", "two", "three"] #variable to store our array
+words << "four" #add element to end of array using shovel operator
+puts words[3]
+Methods - add behaviour for a particular type of object
 ### # **Add elements**
 ### # **Remove elements**
 ### # **Access elements**
@@ -28,6 +35,16 @@
 ### # **4 Simple methods (actually functions: not within a class)**
 ### # **Able to define your own methods**
 ### # **arguments: standard way, optional arguments, keyword arguments and variable arguments**
+Arguments - extra info an object needs
+
+name = "Ruby Monstas"
+name.prepend("Oh, hello, ")
+=> "Oh, hello, Ruby Monstas"
+
+predicate methods return true or false
+
+5.between?(1, 10)
+=> true
 ### # **return value**
 
 ### # **5 Control Flow**
