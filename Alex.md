@@ -36,6 +36,11 @@ Methods - add behaviour for a particular type of object
 ### # **Able to define your own methods**
 ### # **arguments: standard way, optional arguments, keyword arguments and variable arguments**
 Arguments - extra info an object needs
+new method of the class object creates a new instance object then invokes the initialize method on that instance.
+def initialize(x,y)
+@x, @y = x, y
+takes two values we've stored in local variables and assigns them to instance variables (@). These instance variables belong to the object self refers to. Each instance of Point class has own copy of these variables
+Instance variables of an object can only be accessed by the instance method of that object
 
 name = "Ruby Monstas"
 name.prepend("Oh, hello, ")
@@ -62,12 +67,21 @@ predicate methods return true or false
 ### # **Able to write constructors (def initialize)**
 ### # **with and without arguments**
 ### # **Inheritance**
+Objects inherit methods from their classes so concreate strings have same methods as they're instantiated from the same class
 ### # **Inherit methods from parents**
 ### # **Overwrite parents' methods**
 
 ### # **7 scope and visibility**
 ### # **local, instance and class variables (forget about global)**
 ### # **self**
+class Point
+attr_reader :x :y
+
+def self.sum(*points)
+x = y = 0
+end
+
+self uses the DRY (don't repeat yourself) principle.
 ### # **define and access Constants**
 
 ### # **8 Modules**
