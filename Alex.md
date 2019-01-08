@@ -86,6 +86,9 @@ self uses the DRY (don't repeat yourself) principle.
 
 ### # **8 Modules**
 Grouping together classes, methods and constants, providing a namespace/sandbox for methods and constants can play without worrying about being stepped on by other methods/constants
+
+Embed modules into a class by using 
+`include modulename`
 ### # **Static methods**
 ### # **Use modules to share class methods**
 ### # **Use modules to share instance methods**
