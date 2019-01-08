@@ -61,6 +61,31 @@ predicate methods return true or false
 
 ### # **6 Objects and Methods**
 ### # **Understand the difference between instances and classes**
+class SayHello
+  def self.from_the_class
+    "Hello, from a class method"
+  end
+
+  def from_an_instance
+    "Hello, from an instance method"
+  end
+end
+
+>> SayHello.from_the_class
+=> "Hello, from a class method"
+
+>> SayHello.from_an_instance
+=> undefined method `from_an_instance' for SayHello:Class
+
+
+>> hello = SayHello.new
+>> hello.from_the_class
+=> undefined method `from_the_class' for #<SayHello:0x0000557920dac930>
+
+>> hello.from_an_instance
+=> "Hello, from an instance method"
+
+#cannot call an instance method on the clas itself and cannot call a class method on the instance 
 ### # **Define your own classes**
 ### # **Able to write and apply instance methods effectively**
 ### # **Able to write and apply class methods effectively**
