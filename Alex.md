@@ -10,18 +10,20 @@ words = ["one", "two", "three"] #variable to store our array
 words << "four" #add element to end of array using shovel operator
 puts words[3]
 Methods - add behaviour for a particular type of object
-### # **Add elements**
-### # **Remove elements**
-### # **Access elements**
-### # **Iterate through elements**
-### # **Handful of methods from Enumerable**
-### # **#all?**
-### # **#any?**
-### # **#collect` / `#map`**
-### # **#each_with_index and #each_with_object**
-### # **#inject / #reduce**
-### # **#select and #reject**
-### # **#uniq**
+**refer to examples** 
+### Add elements
+### Remove elements
+### Access elements
+### Iterate through elements
+### Handful of methods from Enumerable
+### #all?
+### #any?
+### #collect` / `#map`
+### #each_with_index and #each_with_object
+### #inject / #reduce
+### #select and #reject
+### #uniq
+
 ### # **implement <=> operator for #min #max #sort**
 ### # **Able to determine whether an object is able to respond to a specific method**
 
