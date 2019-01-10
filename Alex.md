@@ -1,17 +1,10 @@
-### # **1 Run plain ruby code**
-### # **with irb**
-### # **with ruby command + .rb file**
-### # **use require and require_relative to load code from another file**
-
-### # **2 Know where the official ruby documentation is and actually use it**
-### # **ruby-doc.org**
-
 ### # **3 Built-in types**
-### # **Strings**
-### # **Symbols**
+### What is the difference between Strings and Symbol? 
+Multiple symbols representing the same value so have the same object_id. Create one object per symbol
+symbols use less memory
 - Unique idenfiers that are code not data (string)
 - Same object id so each symbols refers to the same object
-### # **Arrays and Hashes**
+### What is the difference between Arrays and Hashes?
 Arrays - an object that stores other objects
 words = ["one", "two", "three"] #variable to store our array
 words << "four" #add element to end of array using shovel operator
