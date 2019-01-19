@@ -21,6 +21,11 @@ https://www.jimmycuadra.com/posts/self-in-ruby/
 gives you access to the current object
 obj,meth #sending the meth message to the obj and obj is responding. self.obj
 
-Nginx and google storage
+### Nginx and google storage
 https://user-images.githubusercontent.com/8596475/51429844-6ff82300-1c13-11e9-8c0d-873065acdafd.png
+HTTP load balancing allows you to route your traffic through a single IP and distribute it across multiple backends.
+
+NGINX is a load balancer installed on a single compute engine instance
+
+
 
