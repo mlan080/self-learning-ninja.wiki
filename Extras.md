@@ -1,4 +1,4 @@
-![](nginx)### Json 
+### Json 
 lightweight data interchange format
 collection of name value/pairs referred to as an object, hash table, struct, 
 An ordered list of values
@@ -20,3 +20,7 @@ https://www.jimmycuadra.com/posts/self-in-ruby/
 
 gives you access to the current object
 obj,meth #sending the meth message to the obj and obj is responding. self.obj
+
+Nginx and google storage
+https://user-images.githubusercontent.com/8596475/51429844-6ff82300-1c13-11e9-8c0d-873065acdafd.png
+
