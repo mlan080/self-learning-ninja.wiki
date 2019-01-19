@@ -27,5 +27,9 @@ HTTP load balancing allows you to route your traffic through a single IP and dis
 
 NGINX is a load balancer installed on a single compute engine instance
 
+### DNS server and IP 
+DNS is a computer server that contains the DB of public IPs and their hostnames. converts google.com to 151.153.145
+
+My computer sends request to DNS server and responses with IP address 
 
 
