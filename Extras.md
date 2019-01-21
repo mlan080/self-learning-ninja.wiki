@@ -32,4 +32,8 @@ DNS is a computer server that contains the DB of public IPs and their hostnames.
 
 My computer sends request to DNS server and responses with IP address 
 
+### Database
+SSH tunneling - 
+
+Google compute engine - Virtual machine 
 
