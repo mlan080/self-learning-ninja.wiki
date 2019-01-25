@@ -37,3 +37,15 @@ SSH tunneling -
 
 Google compute engine - Virtual machine 
 
+
+Rails routing from the outside in 
+GET/Patient/17
+get '/patients/:id', to 'patients#show - it asks the router to match it to the controller action 
+
+in the controller
+@patient = Patient.find(params[:id])
+
+in the view 
+<%= link_to 'Patient Record', patient_path(@patient) %>
+
+
