@@ -43,15 +43,40 @@ name.prepend("Oh, hello, ")
 
 predicate methods return true or false
 
+Optional parameters - 
+1. Receive as an array 
+def some_func(*args)
+  puts args.count
+end
+
+some_func("x", nil)
+# 2
+
+2. Receive as a hash 
+def some_func(**args)
+  puts args.count
+end
+
+some_func(a: "x", b: nil)
+# 2
+
+Keyword
+def some_func(**args)
+  puts args.count
+end
+
+some_func(a: "x", b: nil)
+# 2
 5.between?(1, 10)
 => true
 ### # **return value**
 
-### # **5 Control Flow**
+### # **5 Control Flow** - Inside examples 
 ### # **if/else**
 ### # **case statement**
 ### # **loops: each, while**
 ### # **raise and handle errors**
+Raise, Rescue, Begin, end
 ### # **add control-flow to your methods**
 
 ### # **6 Objects and Methods**
@@ -80,7 +105,7 @@ end
 >> hello.from_an_instance
 => "Hello, from an instance method"
 
-#cannot call an instance method on the clas itself and cannot call a class method on the instance 
+#cannot call an instance method on the class itself and cannot call a class method on the instance 
 ### # **Define your own classes**
 ### # **Able to write and apply instance methods effectively**
 ### # **Able to write and apply class methods effectively**
@@ -139,3 +164,4 @@ samp.b1
 samp.b2
 samp.s1
 ### # **Use modules to share instance methods**
+module inherits instance methods from whatever class is under it 
