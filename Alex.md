@@ -19,14 +19,21 @@ Methods - add behaviour for a particular type of object
 ### #all?
 ### #any?
 ### #collect` / `#map`
+each does something with each element, map converts each element by some rule
 ### #each_with_index and #each_with_object
 ### #inject / #reduce
 ### #select and #reject
 ### #uniq
 
 ### # **implement <=> operator for #min #max #sort**
-### # **Able to determine whether an object is able to respond to a specific method**
+### # **How to when an object is able to respond to a specific method?**
+Mutiple objects work together to make larger process happen 
+HOW? 
+1. Objects know how to respond to the message personally - 'I need to send this message. Who should respond to it? 
+2. Objects inherit from class or module - class inheritance is about message delegation. Anything subclasses have in common is moved up to super class and methods are what is different  
+3. Objects know how to ask other objects that will know something - public interface -each class has clear set of methods it expects other objects to use. Make Public interfaces explicit so objects reliably know what to expect from other objects
 
+`
 ### # **4 Simple methods (actually functions: not within a class)**
 ### # **Able to define your own methods**
 ### # **arguments: standard way, optional arguments, keyword arguments and variable arguments**
@@ -50,7 +57,7 @@ def some_func(*args)
 end
 
 some_func("x", nil)
-# 2
+answer 2
 
 2. Receive as a hash 
 def some_func(**args)
@@ -58,7 +65,7 @@ def some_func(**args)
 end
 
 some_func(a: "x", b: nil)
-# 2
+answer 2
 
 Keyword
 def some_func(**args)
@@ -73,7 +80,9 @@ some_func(a: "x", b: nil)
 
 ### # **5 Control Flow** - Inside examples 
 ### # **if/else**
+boolean? Do this if true, Do this if false 
 ### # **case statement**
+Case-when
 ### # **loops: each, while**
 ### # **raise and handle errors**
 Raise, Rescue, Begin, end
@@ -164,4 +173,4 @@ samp.b1
 samp.b2
 samp.s1
 ### # **Use modules to share instance methods**
-module inherits instance methods from whatever class is under it 
+module inherits instance methods from whatever class is under it. Group together  methods that behave the same. 
