@@ -174,3 +174,6 @@ samp.b2
 samp.s1
 ### # **Use modules to share instance methods**
 module inherits instance methods from whatever class is under it. Group together  methods that behave the same. 
+
+Modules used as namespace or 
+share behavior 
