@@ -122,6 +122,8 @@ end
 ### # **with and without arguments**
 ### # **Inheritance**
 Objects inherit methods from their classes so concreate strings have same methods as they're instantiated from the same class
+I want to build an object similar to one that exists (sperclass/base class) but instead of writing a new class I'll reference and existing class and indicate what is different (subclass/derived class)
+
 ### # **Inherit methods from parents**
 ### # **Overwrite parents' methods**
 
