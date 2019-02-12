@@ -128,6 +128,7 @@ I want to build an object similar to one that exists (sperclass/base class) but 
 - Use alias if you would like to keep the overridden method available outside of the overriding method
 ### # **Inherit methods from parents**
 ### # **Overwrite parents' methods**
+https://launchschool.com/books/oo_ruby/read/inheritance
 
 ### # **7 scope and visibility**
 ### # **local, instance and class variables (forget about global)**
