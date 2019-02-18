@@ -185,3 +185,10 @@ module inherits instance methods from whatever class is under it. Group together
 
 Modules used as namespace or 
 share behavior 
+
+### Mocks and subs 
+Dummy implementations of objects the code under test interacts with 
+Mocks - inputs to the code under test. 
+- objects that register calls they receive. In test assertion we can can verify on mocks that all expected actions were performed
+stubs - output to the code under test. An object that holds predefined data and uses it to answer calls during tests eg. An object that needs to grab some data from the database to respond to a method call. Instead of a real object we use a stub 
+- object that registers calls 
