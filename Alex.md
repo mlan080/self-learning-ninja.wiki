@@ -85,6 +85,9 @@ boolean? Do this if true, Do this if false
 Case-when
 ### # **loops: each, while**
 ### # **raise and handle errors**
+Error is an instance of a class that includes the Exception class in it's ancestor chain 
+Error is known as 'exception' 
+
 Raise, Rescue, Begin, end
 ### # **add control-flow to your methods**
 
