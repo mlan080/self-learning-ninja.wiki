@@ -48,4 +48,8 @@ in the controller
 in the view 
 <%= link_to 'Patient Record', patient_path(@patient) %>
 
+#dig 
+retrieves a value from the array/hash given a set of keys if no value is found it returns nil
 
+#delegate method 
+can use in your class to delegate a specific method to an associate object
