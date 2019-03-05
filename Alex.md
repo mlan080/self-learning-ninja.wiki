@@ -147,7 +147,7 @@ self uses the DRY (don't repeat yourself) principle.
 ### # **define and access Constants**
 
 ### # **8 Modules (mixins)**
-Grouping together classes, methods and constants, providing a namespace/sandbox for methods and constants can play without worrying about being stepped on by other methods/constants
+grouping together with same behavior 
 
 Embed modules into a class by using 
 `include modulename`
